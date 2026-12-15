@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
     <meta charset="utf-8">
-    <title>Giới thiệu bản thân - Trần Hữu Nguyễn Tiên</title>
+    <title>Giới thiệu bản thân - Trần Hữu Nguyên Tiên</title>
     <style>
         body {
             background-color: #ffffff;
@@ -30,6 +30,7 @@
             height: auto;
             border-radius: 10px;
             border: 1px solid #dddddd;
+            margin-top: 85px;
         }
 
         .cot-phai {
@@ -48,6 +49,22 @@
             color: #333333;
             margin-top: 22px;
             margin-bottom: 8px;
+        }
+
+        .khung-video {
+            margin-bottom: 20px;
+        }
+
+        .khung-video p {
+            margin-bottom: 8px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 480px;
+            height: 270px;
+            border-radius: 8px;
+            border: 1px solid #dddddd;
         }
 
         ul {
@@ -80,12 +97,12 @@
     <div class="khung-chinh">
         <!-- CỘT BÊN TRÁI: ẢNH ĐẠI DIỆN -->
         <div class="cot-trai">
-            <img src="Anh_dai_dien.jpg" alt="Ảnh của Trần Hữu Nguyên Tiên" style="margin-top: 85px;">
+            <img src="Anh_dai_dien.jpg" alt="Ảnh của Trần Hữu Nguyên Tiên">
         </div>
 
         <!-- CỘT BÊN PHẢI: TOÀN BỘ THÔNG TIN GIỚI THIỆU -->
         <div class="cot-phai">
-            <h1>TRẦN HỮU NGUYỄN TIÊN</h1>
+            <h1>TRẦN HỮU NGUYÊN TIÊN</h1>
 
             <h2>1. Thông tin cá nhân</h2>
             <p><strong>Lớp:</strong> 12/2</p>
@@ -94,16 +111,16 @@
             <p><strong>Sở thích:</strong> Nghe nhạc, xem phim, đọc sách và tìm hiểu công nghệ.</p>
 
             <h2>2. Âm nhạc & Video yêu thích</h2>
-            <ul>
-                <li>
-                    <strong>Bài nhạc yêu thích:</strong> 
-                    <a href="https://youtu.be/opLf2yl1n6M?si=qOx3OoFx0hxfWc5x" target="_blank">Túy Âm Giao Hưởng (YouTube)</a>
-                </li>
-                <li>
-                    <strong>MV yêu thích:</strong> 
-                    <a href="https://youtu.be/_E-7A81Ac8U?si=LfeilRqHsT5p8nQZ" target="_blank">Cause I Love You - Noo Phước Thịnh (YouTube)</a>
-                </li>
-            </ul>
+            
+            <div class="khung-video">
+                <p><strong>Bài nhạc yêu thích:</strong> Túy Âm Giao Hưởng</p>
+                <iframe src="https://youtube.com" title="Túy Âm Giao Hưởng" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <div class="khung-video">
+                <p><strong>MV yêu thích:</strong> Cause I Love You - Noo Phước Thịnh</p>
+                <iframe src="https://youtube.com" title="Cause I Love You" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
 
             <!-- PHẦN CUỐI: ĐƯỜNG DẪN TRANG CÁ NHÂN -->
             <div class="chan-trang">
